@@ -1,0 +1,13 @@
+name: astrbot_plugin_voice_tool
+author: blackjack2022
+version: "1.0.0"
+desc: 让大模型（LLM）通过 Function Calling 主动决定何时调用 TTS 发送语音消息，不再受限于固定的全局概率。
+display_name: AI 主动语音工具
+short_desc: 注册 send_voice 工具，让大模型理解用户意图后主动发送语音消息。
+repo: https://github.com/blackjack2022/astrbot_plugin_voice_tool
+category: ai
+tags:
+  - tts
+  - voice
+  - llm_tool
+astrbot_version: ">=4.16,<5"

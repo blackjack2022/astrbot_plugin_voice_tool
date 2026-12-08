@@ -1,0 +1,20 @@
+{
+  "max_text_length": {
+    "description": "单条语音最大字数上限",
+    "type": "int",
+    "hint": "防止模型一次生成过长文本导致 TTS 合成超时，超出部分会被自动截断。",
+    "default": 200
+  },
+  "tts_provider_id": {
+    "description": "指定使用的 TTS 提供商 ID（留空则自动使用当前生效的 TTS 提供商）",
+    "type": "string",
+    "hint": "通常留空即可；若全局 TTS 已关闭但仍想让本工具可用，可在此填写你在后台配置的 TTS 提供商 ID（如 大肥鱼语音-Edge）。",
+    "default": ""
+  },
+  "only_admin": {
+    "description": "仅允许管理员触发主动语音",
+    "type": "bool",
+    "hint": "开启后，仅 AstrBot 管理员（主人）的对话允许模型调用 send_voice 工具。",
+    "default": false
+  }
+}
